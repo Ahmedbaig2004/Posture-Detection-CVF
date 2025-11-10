@@ -1,0 +1,8 @@
+# Ignore virtual environment directory
+venv/
+.venv/
+myenv/
+
+
+# Optionally, if you have other virtual environment names, you can add them:
+# myproject-venv/
